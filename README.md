@@ -99,6 +99,34 @@ Note: `diary_entries.txt` is generated automatically when the first entry is sav
 - Learned searching, editing and deleting records.
 - Improved problem-solving skills.
 
+
+
+## 📸 Application Screenshots
+
+### 1. Main Menu
+![Main Menu](Screenshots/main-menu.png)
+
+### 2. Writing Entries
+![Writing Entry](Screenshots/write-entry1.png)
+![Writing Another Entry](Screenshots/write-entry2.png)
+
+### 3. View All Entries
+![View Entries](Screenshots/view-entries.png)
+
+### 4. Search by Date
+![Search by Date](Screenshots/search-date.png)
+
+### 5. Search by Word
+![Search by Word](Screenshots/search-word.png)
+
+### 6. Edit Entry
+![Edit Entry](Screenshots/edit.png)
+
+### 7. Delete Entry
+![Delete Entry](Screenshots/delete.png)
+
+
+
 ## 👨‍💻 Author
 
 **Nikhil Laxman Shelke**
